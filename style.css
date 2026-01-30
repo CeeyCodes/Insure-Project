@@ -1,0 +1,219 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.logo{
+    padding: 10px 0;
+}
+
+.nav-links li{
+    list-style: none;
+    display: inline;
+    margin: 0 20px;
+}
+
+.nav-links li a{
+    text-decoration: none;
+    color: hsl(256, 26%, 20%);
+    font-size: lighter;
+    font-family: sans-serif;
+}
+
+.nav-links li a:hover{
+    text-decoration: 3px underline purple;
+    text-transform: uppercase;
+}
+
+nav{
+    display: flex;
+    justify-content: space-around;
+    align-items: right;
+    padding: 20px 0;
+    background-color: white;
+    position: fixed;
+    width: 100%;
+}
+
+.btn{
+    padding: 10px 20px;
+    border: solid 2px;
+    color: hsl(256, 26%, 20%);
+    background-color: white;
+}
+
+.hero-section{
+    display: flex;
+    justify-content: space-around;
+    padding: 50px 50px;
+    background-color: hsl(256, 26%, 20%);
+}
+
+.hero-section .hero-text{
+    margin: 40px 170px 40px 170px;
+}
+
+.hero-section .hero-text h1{
+    width: 45%;
+    color: white;
+    word-spacing: 5px;
+}
+
+.hero-section .hero-text p{
+    width: 100%;
+    color: white;
+    margin: 50px 0;
+    line-height: 1.5;
+}
+
+.btn2{
+    padding: 10px 20px;
+    border: solid 2px;
+    color: white;
+    background-color: hsl(256, 26%, 20%);
+}
+
+.hero-image{
+    width: 400px;
+    height: 450px;
+    margin-right: 170px;
+}
+
+.main-card{
+    background-color: white;
+    padding: 60px 200px;
+}
+
+.card-section{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 50px;
+    gap: 50px;
+}
+
+.card-section .card h2{
+    margin: 20px 0;
+}
+
+.card-section p{
+    color: hsl(273, 4%, 51%);
+    line-height: 1.5;
+    width: 90%;
+}
+
+.cta-banner{
+ background-color: hsl(256, 26%, 20%);
+ color: white;
+ display: flex;
+ justify-content: space-evenly;
+ margin: 40px 200px 40px 200px;
+}
+
+.cta-banner h1{
+    margin: 60px 60px;
+}
+
+.cta-banner .btn2{
+    margin: 60px 60px;
+}
+
+.footer{
+    background-color: #f1f1f1;
+    padding: 50px;
+}
+
+.footer-logo{
+    display: flex;
+    justify-content: space-between;
+    align-items: right;
+    padding: 40px 150px 40px 150px;
+    gap: 10px;
+}
+
+.footer h4{
+    margin-bottom: 10px;
+    font-size: lighter;
+}
+
+.footer-column{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 40px 150px 40px 150px;
+}
+
+.footer ul{
+    list-style: none;
+}
+
+
+/* Media Query */
+@media screen and (max-width: 850px) {
+    .nav-links li{
+        display: none;
+    }
+
+    .nav-links .btn{
+        display: none;
+    }
+
+    .hero-section{
+        flex-direction: column-reverse;
+        padding: 0px;
+        margin: 0;
+        width: 100%;
+    }   
+
+    .hero-section .hero-text{
+        margin: 40px 50px;
+        padding: 5px;
+    }
+
+    .hero-section .hero-text h1{
+        width: 80%;
+    }
+
+    .hero-section .hero-text p{
+        width: 100%;
+        align-items: center;
+    }
+
+    .main-card{
+        padding: 50px;
+        width: 100%;
+    }
+
+    .card-section{
+        flex-direction: column;
+    }
+
+    .cta-banner{
+        margin: 0px;
+        flex-direction: column;
+    }
+
+    .cta-banner h1{
+        width: 50%;
+    }
+
+    .footer{
+        padding: 0;
+    }
+
+    .footer-logo{
+        flex-direction: column;
+        padding: 50px;
+    }
+
+    .footer-column{
+        padding: 50px;
+        flex-direction: column;
+    }
+
+    .footer ul{
+        margin-bottom: 10px;
+    }
+
+}  
+
