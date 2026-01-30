@@ -4,6 +4,10 @@
     box-sizing: border-box;
 }
 
+body{
+    overflow-x: hidden;
+}
+
 .logo{
     padding: 10px 0;
 }
@@ -209,10 +213,12 @@ nav{
     .footer-column{
         padding: 50px;
         flex-direction: column;
+        gap: 50px;
     }
 
     .footer ul{
         margin-bottom: 10px;
+        /* gap: 50px; */
     }
 
 }  
